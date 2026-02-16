@@ -1,0 +1,158 @@
+{
+  "profile": {
+    "name": "Saad Ali",
+    "role": "Flutter Developer",
+    "contact": {
+      "phone": "03104742123",
+      "email": "saadali18716@gmail.com",
+      "location": "Lahore, Pakistan",
+      "socials": {
+        "linkedin": "https://www.linkedin.com/in/saad-ali-194a22224?utm_source=share_via&utm_content=profile&utm_medium=member_android",
+        "twitter": "https://x.com/SaadAli47029785",
+        "github": "https://github.com/saadii-security"
+      }
+    },
+    "summary": "Flutter Developer with expertise in mobile and cloud development. Skilled in cloud deployment and management using AWS services such as Lambda, EC2, RDS, S3, and CloudFront. Experienced in cost optimization, achieving a 70-80% expense reduction through effective cloud strategies. Proficient in containerization, CI/CD pipelines, and DevOps practices to streamline development workflows. Strong knowledge of Linux, Kubernetes, Docker, and serverless computing. Capable of handling client communications and delivering high-impact projects."
+  },
+  "skills": {
+    "languages": ["Flutter", "Dart", "Python", "Golang", "Javascript"],
+    "cloud": ["AWS Lambda", "EC2", "S3", "RDS", "CloudFront", "Firebase", "Supabase"],
+    "devops": ["Docker", "Kubernetes", "Jenkins", "CI/CD"],
+    "tools": ["Playwright", "Postman", "Linux", "Microsoft BI", "Shopify", "WordPress"]
+  },
+  "experience": [
+    {
+      "role": "Flutter & Cloud Developer",
+      "company": "Vertex360",
+      "period": "Sept 2024 - Present",
+      "description": [
+        "Developing Flutter-based mobile applications with seamless cloud integration.",
+        "Managing deployments on AWS, including Lambda, EC2, S3, and RDS.",
+        "Implemented cost optimization strategies reducing expenses by 70-80%.",
+        "Delivered multiple high-impact projects appreciated by clients."
+      ]
+    },
+    {
+      "role": "DevOps Engineer Intern",
+      "company": "Teczon Labs",
+      "period": "Jan 2024 - Aug 2024",
+      "description": [
+        "Created CI/CD pipelines and automated workflows for improved efficiency.",
+        "Worked on containerization and deployment orchestration.",
+        "Managed testing environments and improved system performance.",
+        "Oversaw sales and marketing, strengthening client relationships."
+      ]
+    }
+  ],
+  "education": [
+    {
+      "degree": "Bachelor's in Computer Science",
+      "institution": "Lahore Garrison University",
+      "period": "Oct 2020 - Oct 2024"
+    },
+    {
+      "degree": "INTERMEDIATE - ICS",
+      "institution": "Garrison College for Boys",
+      "period": "2018-2020"
+    }
+  ],
+  "certifications": [
+    "AWS Certified Solutions Architect (Associate) - Udemy",
+    "AWS Knowledge: Serverless - AWS Certified",
+    "Docker - Pluralsight"
+  ],
+  "projects": [
+    {
+      "title": "Edge ringLight",
+      "description": "Turn your phone screen into a pro ring light — perfect selfies & calls, anytime, anywhere. Free on Play Store!",
+      "detailedDescription": "It lights up the edges/borders of your display in customizable colors (warm/cool), brightness levels, and modes. Creates soft, even glow around your face for better lighting in low-light situations — great for selfies, TikTok/Reels videos, video calls (Zoom, WhatsApp, etc.), makeup tutorials, or streaming without a physical ring light.\n\nSuper simple & lightweight: No extra hardware needed — just open the app, adjust settings, prop your phone facing you, and record/call.",
+      "techStack": ["Flutter", "Dart", "Android"],
+      "link": "https://play.google.com/store/apps/details?id=com.edgeringlight.edgeringlight",
+      "package": "com.edgeringlight.edgeringlight",
+      "stats": "100+ Downloads",
+      "displayType": "store",
+      "isInstallable": true,
+      "logo": "/assets/projects/edgeringlight/logo.png",
+      "screenshots": [
+        "/assets/projects/edgeringlight/screenshot1.jpeg",
+        "/assets/projects/edgeringlight/screenshot2.jpeg",
+        "/assets/projects/edgeringlight/screenshot3.jpeg",
+        "/assets/projects/edgeringlight/screenshot4.jpeg"
+      ]
+    },
+    {
+      "title": "Islamic Content Automation",
+      "description": "A hands-off content creation machine for social media generating high-quality Islamic Reels and TikToks.",
+      "detailedDescription": "This automation is designed to be a hands-off content creation machine for social media (specifically Instagram Reels and TikTok). The system ensures that 2 high-quality Reels are generated every day automatically.\n\n🎯 What the Automation is for:\n- Consistent daily Quranic reminders with a premium 'Nature + Verse' aesthetic.\n- Reaching a wider audience on social media by posting consistently.\n\n⚙️ Technical Architecture:\n- Fetch-Generate-Assemble pipeline controlled by Python scripts.\n- Brain: Cron jobs for daily scheduling.\n- Fetchers: Connects to Quran API and Pixabay for high-quality audio and nature visuals.\n- Visual Artist: Dynamic text overlays using Pillow and Amiri Bold font for precise word-timing.\n- Engineering: FFmpeg for frame-by-frame rendering and audio stitching.\n- Captioning: Automated Instagram-ready captions and hashtag generation.\n\n🚀 Results:\n- 7k+ Views and 3k+ Likes on Instagram in one week.\n- 3k Views and 15h Watch time on YouTube analysis.\n\n⚠️ Note: This is a backend automation tool and cannot be installed on a device.",
+      "techStack": ["Python", "Cron", "FFmpeg", "Quran API", "Pixabay", "Pillow"],
+      "link": "#",
+      "package": "Daily Automation Tool",
+      "stats": "7k+ Weekly Views",
+      "displayType": "standard",
+      "isInstallable": false,
+      "logo": "/assets/projects/islamic-reminders/logo.png"
+    },
+    {
+      "title": "365 Days Tracker",
+      "description": "A unique productivity app that visualizes your year through daily automatic wallpaper updates with status dots.",
+      "detailedDescription": "365 Days Tracker is a Flutter-based productivity tool designed to give you a constant visual sense of time. It puts a grid of 365 dots directly on your phone's wallpaper, representing every day of the year.\n\n✨ Features:\n- Current day and past days are visually distinguished on the grid.\n- Hands-off automation: The app automatically updates your wallpaper daily at midnight.\n- Minimalist design: A clean, non-intrusive way to stay grounded in your yearly goals.\n- Dynamic generation: Dot grids are generated on-the-fly to match your screen resolution.\n\nNote: This app is currently in development and not yet available on the Play Store.",
+      "techStack": ["Flutter", "Dart", "Android OS APIs", "Wallpaper Manager"],
+      "link": "#",
+      "package": "com.saadali.tracker365",
+      "stats": "In Development",
+      "displayType": "standard",
+      "isInstallable": false,
+      "logo": "/assets/projects/365dtracker/screenshot1.jpeg",
+      "screenshots": [
+        "/assets/projects/365dtracker/screenshot1.jpeg",
+        "/assets/projects/365dtracker/screenshot2.jpeg",
+        "/assets/projects/365dtracker/screenshot3.jpeg",
+        "/assets/projects/365dtracker/screenshot4.jpeg",
+        "/assets/projects/365dtracker/screenshot5.jpeg"
+      ]
+    },
+    {
+      "title": "ContinueGPT",
+      "description": "A lightweight Chrome extension to maintain conversation context across AI chats after reaching message limits.",
+      "detailedDescription": "ContinueGPT is a lightweight Chrome extension that solves the frustration of losing conversation context when ChatGPT (or similar AI tools) hits the message/token limit.\n\nKey features:\n- Click-to-summarize current chat context.\n- Persona-based summaries (Developer, Student, Researcher, etc.).\n- 100% client-side: no external servers or API keys needed.\n- Works directly on ChatGPT interface.\n- Eliminate the manual work of re-explaining context to the AI.\n\nGoal: Remove the 2–5 minute pain of re-typing or re-summarizing every time the limit hits.",
+      "techStack": ["React 19", "Vite", "Tailwind CSS", "Framer Motion", "Groq", "Supabase", "Chrome Extension MV3"],
+      "link": "https://chromewebstore.google.com/detail/continuegpt/jihcppkaebdifkodnlhgabdfgjmpjlcm",
+      "package": "Chrome Extension",
+      "stats": "Productivity Tool",
+      "displayType": "store",
+      "isInstallable": true,
+      "logo": "/assets/projects/continuegpt/logo.png",
+      "screenshots": ["/assets/projects/continuegpt/logo.png"]
+    },
+    {
+      "title": "SquadHub Clone",
+      "description": "A dashboard-style portfolio website built with React and Vite, featuring a responsive layout and glassmorphism effects.",
+      "techStack": ["React", "Vite", "Tailwind CSS"],
+      "link": "#"
+    },
+    {
+      "title": "Flutter E-commerce App",
+      "description": "A fully functional e-commerce mobile application with payment gateway integration and real-time order tracking.",
+      "techStack": ["Flutter", "Firebase", "Stripe"],
+      "link": "#"
+    },
+    {
+      "title": "Cloud Infrastructure Automation",
+      "description": "Automated cloud infrastructure provisioning using Terraform and AWS CloudFormation.",
+      "techStack": ["AWS", "Terraform", "Python"],
+      "link": "#"
+    },
+    {
+      "title": "DevOps CI/CD Pipeline",
+      "description": "Implemented a robust CI/CD pipeline for a microservices architecture using Jenkins and Docker.",
+      "techStack": ["Jenkins", "Docker", "Kubernetes"],
+      "link": "#"
+    },
+     {
+      "title": "Smart Home Automation",
+      "description": "IoT-based home automation system controlled via a mobile app.",
+      "techStack": ["Flutter", "IoT", "C++"],
+      "link": "#"
+    }
+  ]
+}
